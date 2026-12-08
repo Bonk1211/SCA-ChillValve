@@ -1,6 +1,10 @@
 # SCA-ChillValve
 
-Distributed cooperative-control prototype for HVAC valves in tropical data centers.
+Distributed cooperative-control simulation for HVAC valves in tropical data centres, comparing baseline control with three-layer rules, ML and distributed coordination.
+
+**Recognition:** National Champion — SCA × ASHRAE UM Case Study & Pitching Competition 2026.
+
+**Scope:** Simulation only; not validated for physical equipment.
 See `docs/ChillValve_Implementation_PRD_v1.md` for the full spec.
 
 ## Quickstart (backend + sim)
@@ -136,3 +140,4 @@ identically regardless of whether explanations are enabled.
   `xcode-select --install`, then `uv sync` again.
 - **Dashboard shows "disconnected"** — check that the backend is running on
   `localhost:8000`. The dashboard auto-reconnects every 1–10 s.
+
